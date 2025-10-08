@@ -1,0 +1,22 @@
+/*// =============================================================================
+// Ella Custom CSS - Customize The Style For Layout
+// =============================================================================
+
+// =============================================================================
+//
+// IMPORTANT DISCLAIMER
+// Shopify is notifying shop owners about the need to convert scss files to css files.
+// Please use only CSS to style the layout.
+//
+// =============================================================================*/
+.quickSearchResultsBlock:not(.is-show) {
+    display: none !important;
+}
+
+.header-single-line__content .header__search .search-modal__form .search__input {
+  flex-shrink: 0;
+}
+
+.predictive-search {
+  display: none;
+}
